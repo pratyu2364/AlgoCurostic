@@ -1,0 +1,537 @@
+[
+  {
+    "title": "Two Sum",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table"
+    ],
+    "acceptance_rate": 57.02,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "1",
+      "slug": "two-sum",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Palindrome Number",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/palindrome-number/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "Math"
+    ],
+    "acceptance_rate": 60.21,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "9",
+      "slug": "palindrome-number",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Valid Parentheses",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "String",
+      "Stack"
+    ],
+    "acceptance_rate": 43.65,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "20",
+      "slug": "valid-parentheses",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Merge Two Sorted Lists",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "Linked List",
+      "Recursion"
+    ],
+    "acceptance_rate": 67.88,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "21",
+      "slug": "merge-two-sorted-lists",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Same Tree",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/same-tree/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "acceptance_rate": 66.57,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "100",
+      "slug": "same-tree",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Roman to Integer",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/roman-to-integer/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "Math",
+      "String"
+    ],
+    "acceptance_rate": 66.19,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "13",
+      "slug": "roman-to-integer",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Longest Common Prefix",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/longest-common-prefix/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "String",
+      "Trie"
+    ],
+    "acceptance_rate": 47.03,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "14",
+      "slug": "longest-common-prefix",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Remove Duplicates from Sorted Array",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Two Pointers"
+    ],
+    "acceptance_rate": 62.19,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "26",
+      "slug": "remove-duplicates-from-sorted-array",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Remove Element",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/remove-element/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Two Pointers"
+    ],
+    "acceptance_rate": 61.31,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "27",
+      "slug": "remove-element",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Find the Index of the First Occurrence in a String",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "Two Pointers",
+      "String",
+      "String Matching"
+    ],
+    "acceptance_rate": 46.2,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "28",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Add Two Numbers",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/add-two-numbers/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "Linked List",
+      "Math",
+      "Recursion"
+    ],
+    "acceptance_rate": 47.87,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "2",
+      "slug": "add-two-numbers",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Longest Substring Without Repeating Characters",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Sliding Window"
+    ],
+    "acceptance_rate": 38.43,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "3",
+      "slug": "longest-substring-without-repeating-characters",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Container With Most Water",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/container-with-most-water/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Greedy"
+    ],
+    "acceptance_rate": 59.46,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "11",
+      "slug": "container-with-most-water",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Combinations",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/combinations/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "Backtracking"
+    ],
+    "acceptance_rate": 74.13,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "77",
+      "slug": "combinations",
+      "has_solution": true,
+      "has_video_solution": false,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Validate Binary Search Tree",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "acceptance_rate": 35.32,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "98",
+      "slug": "validate-binary-search-tree",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Longest Palindromic Substring",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "Two Pointers",
+      "String",
+      "Dynamic Programming"
+    ],
+    "acceptance_rate": 37.25,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "5",
+      "slug": "longest-palindromic-substring",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Zigzag Conversion",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/zigzag-conversion/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "String"
+    ],
+    "acceptance_rate": 53.45,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "6",
+      "slug": "zigzag-conversion",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Reverse Integer",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/reverse-integer/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "Math"
+    ],
+    "acceptance_rate": 31.46,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "7",
+      "slug": "reverse-integer",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "String to Integer (atoi)",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/string-to-integer-atoi/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "String"
+    ],
+    "acceptance_rate": 20.52,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "8",
+      "slug": "string-to-integer-atoi",
+      "has_solution": true,
+      "has_video_solution": false,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Integer to Roman",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/integer-to-roman/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "Hash Table",
+      "Math",
+      "String"
+    ],
+    "acceptance_rate": 70.36,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "12",
+      "slug": "integer-to-roman",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Median of Two Sorted Arrays",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+    "problem_description": null,
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Binary Search",
+      "Divide and Conquer"
+    ],
+    "acceptance_rate": 45.84,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "4",
+      "slug": "median-of-two-sorted-arrays",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Regular Expression Matching",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/regular-expression-matching/",
+    "problem_description": null,
+    "difficulty": "Hard",
+    "tags": [
+      "String",
+      "Dynamic Programming",
+      "Recursion"
+    ],
+    "acceptance_rate": 30.37,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "10",
+      "slug": "regular-expression-matching",
+      "has_solution": true,
+      "has_video_solution": false,
+      "frequency": null
+    }
+  },
+  {
+    "title": "N-Queens II",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/n-queens-ii/",
+    "problem_description": null,
+    "difficulty": "Hard",
+    "tags": [
+      "Backtracking"
+    ],
+    "acceptance_rate": 78.1,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "52",
+      "slug": "n-queens-ii",
+      "has_solution": true,
+      "has_video_solution": false,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Merge k Sorted Lists",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+    "problem_description": null,
+    "difficulty": "Hard",
+    "tags": [
+      "Linked List",
+      "Divide and Conquer",
+      "Heap (Priority Queue)",
+      "Merge Sort"
+    ],
+    "acceptance_rate": 58.79,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "23",
+      "slug": "merge-k-sorted-lists",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Reverse Nodes in k-Group",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+    "problem_description": null,
+    "difficulty": "Hard",
+    "tags": [
+      "Linked List",
+      "Recursion"
+    ],
+    "acceptance_rate": 65.25,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "25",
+      "slug": "reverse-nodes-in-k-group",
+      "has_solution": true,
+      "has_video_solution": false,
+      "frequency": null
+    }
+  }
+]

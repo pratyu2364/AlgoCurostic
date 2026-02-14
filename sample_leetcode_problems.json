@@ -1,0 +1,182 @@
+[
+  {
+    "title": "Two Sum",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": ["Array", "Hash Table"],
+    "acceptance_rate": 49.5,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "1",
+      "slug": "two-sum",
+      "has_solution": true,
+      "has_video_solution": false,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Valid Parentheses",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": ["String", "Stack"],
+    "acceptance_rate": 40.2,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "20",
+      "slug": "valid-parentheses",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Best Time to Buy and Sell Stock",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": ["Array", "Dynamic Programming"],
+    "acceptance_rate": 54.8,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "121",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Binary Search",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/binary-search/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": ["Array", "Binary Search"],
+    "acceptance_rate": 55.1,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "704",
+      "slug": "binary-search",
+      "has_solution": true,
+      "has_video_solution": false,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Merge Two Sorted Lists",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": ["Linked List", "Recursion"],
+    "acceptance_rate": 62.4,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "21",
+      "slug": "merge-two-sorted-lists",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Maximum Subarray",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/maximum-subarray/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": ["Array", "Divide and Conquer", "Dynamic Programming"],
+    "acceptance_rate": 50.3,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "53",
+      "slug": "maximum-subarray",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Climbing Stairs",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/climbing-stairs/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": ["Math", "Dynamic Programming", "Memoization"],
+    "acceptance_rate": 51.8,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "70",
+      "slug": "climbing-stairs",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Reverse Linked List",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/reverse-linked-list/",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": ["Linked List", "Recursion"],
+    "acceptance_rate": 73.5,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "206",
+      "slug": "reverse-linked-list",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Coin Change",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/coin-change/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": ["Array", "Dynamic Programming", "Breadth-First Search"],
+    "acceptance_rate": 43.1,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "322",
+      "slug": "coin-change",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  },
+  {
+    "title": "Longest Increasing Subsequence",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": ["Array", "Binary Search", "Dynamic Programming"],
+    "acceptance_rate": 52.8,
+    "likes": null,
+    "dislikes": null,
+    "metadata": {
+      "question_id": "300",
+      "slug": "longest-increasing-subsequence",
+      "has_solution": true,
+      "has_video_solution": true,
+      "frequency": null
+    }
+  }
+]

@@ -1,0 +1,508 @@
+[
+  {
+    "title": "Blackslex and Showering",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/2179/B",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "dp",
+      "greedy",
+      "implementation"
+    ],
+    "acceptance_rate": null,
+    "likes": 26936,
+    "dislikes": null,
+    "metadata": {
+      "rating": 800,
+      "contest_id": 2179,
+      "index": "B",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Solitaire",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/208/B",
+    "problem_description": null,
+    "difficulty": "Hard",
+    "tags": [
+      "dfs and similar",
+      "dp"
+    ],
+    "acceptance_rate": null,
+    "likes": 1456,
+    "dislikes": null,
+    "metadata": {
+      "rating": 1900,
+      "contest_id": 208,
+      "index": "B",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Infinite Sequence (Hard Version)",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/2071/D2",
+    "problem_description": null,
+    "difficulty": "Expert",
+    "tags": [
+      "bitmasks",
+      "brute force",
+      "constructive algorithms",
+      "data structures",
+      "dp",
+      "implementation",
+      "math"
+    ],
+    "acceptance_rate": null,
+    "likes": 1042,
+    "dislikes": null,
+    "metadata": {
+      "rating": 2500,
+      "contest_id": 2071,
+      "index": "D2",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Destroying Bridges",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/1944/A",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "graphs",
+      "greedy",
+      "math"
+    ],
+    "acceptance_rate": null,
+    "likes": 27769,
+    "dislikes": null,
+    "metadata": {
+      "rating": 800,
+      "contest_id": 1944,
+      "index": "A",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Wires",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/1250/N",
+    "problem_description": null,
+    "difficulty": "Expert",
+    "tags": [
+      "dfs and similar",
+      "graphs",
+      "greedy"
+    ],
+    "acceptance_rate": null,
+    "likes": 1722,
+    "dislikes": null,
+    "metadata": {
+      "rating": 2000,
+      "contest_id": 1250,
+      "index": "N",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Tick, Tock",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/1758/E",
+    "problem_description": null,
+    "difficulty": "Expert",
+    "tags": [
+      "combinatorics",
+      "dfs and similar",
+      "dsu",
+      "graphs"
+    ],
+    "acceptance_rate": null,
+    "likes": 984,
+    "dislikes": null,
+    "metadata": {
+      "rating": 2500,
+      "contest_id": 1758,
+      "index": "E",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Reverse a Permutation",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/2193/B",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "greedy"
+    ],
+    "acceptance_rate": null,
+    "likes": 26419,
+    "dislikes": null,
+    "metadata": {
+      "rating": 800,
+      "contest_id": 2193,
+      "index": "B",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Good String",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/1165/C",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "greedy"
+    ],
+    "acceptance_rate": null,
+    "likes": 14125,
+    "dislikes": null,
+    "metadata": {
+      "rating": 1300,
+      "contest_id": 1165,
+      "index": "C",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Game of the Rows",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/839/B",
+    "problem_description": null,
+    "difficulty": "Hard",
+    "tags": [
+      "brute force",
+      "greedy",
+      "implementation"
+    ],
+    "acceptance_rate": null,
+    "likes": 3429,
+    "dislikes": null,
+    "metadata": {
+      "rating": 1900,
+      "contest_id": 839,
+      "index": "B",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Sum in Binary Tree",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/1843/C",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "bitmasks",
+      "combinatorics",
+      "math",
+      "trees"
+    ],
+    "acceptance_rate": null,
+    "likes": 38827,
+    "dislikes": null,
+    "metadata": {
+      "rating": 800,
+      "contest_id": 1843,
+      "index": "C",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "New Year Tree",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/620/E",
+    "problem_description": null,
+    "difficulty": "Expert",
+    "tags": [
+      "bitmasks",
+      "data structures",
+      "trees"
+    ],
+    "acceptance_rate": null,
+    "likes": 6868,
+    "dislikes": null,
+    "metadata": {
+      "rating": 2100,
+      "contest_id": 620,
+      "index": "E",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Death DBMS",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/1437/G",
+    "problem_description": null,
+    "difficulty": "Expert",
+    "tags": [
+      "data structures",
+      "string suffix structures",
+      "strings",
+      "trees"
+    ],
+    "acceptance_rate": null,
+    "likes": 1211,
+    "dislikes": null,
+    "metadata": {
+      "rating": 2600,
+      "contest_id": 1437,
+      "index": "G",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Square Year",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/2114/A",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "binary search",
+      "brute force",
+      "math"
+    ],
+    "acceptance_rate": null,
+    "likes": 41815,
+    "dislikes": null,
+    "metadata": {
+      "rating": 800,
+      "contest_id": 2114,
+      "index": "A",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Geometric Progression",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/567/C",
+    "problem_description": null,
+    "difficulty": "Hard",
+    "tags": [
+      "binary search",
+      "data structures",
+      "dp"
+    ],
+    "acceptance_rate": null,
+    "likes": 10349,
+    "dislikes": null,
+    "metadata": {
+      "rating": 1700,
+      "contest_id": 567,
+      "index": "C",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Petya and Tree",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/85/C",
+    "problem_description": null,
+    "difficulty": "Expert",
+    "tags": [
+      "binary search",
+      "dfs and similar",
+      "probabilities",
+      "sortings",
+      "trees"
+    ],
+    "acceptance_rate": null,
+    "likes": 602,
+    "dislikes": null,
+    "metadata": {
+      "rating": 2200,
+      "contest_id": 85,
+      "index": "C",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Notelock",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/2154/A",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "greedy",
+      "two pointers"
+    ],
+    "acceptance_rate": null,
+    "likes": 22309,
+    "dislikes": null,
+    "metadata": {
+      "rating": 800,
+      "contest_id": 2154,
+      "index": "A",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "An impassioned circulation of affection",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/814/C",
+    "problem_description": null,
+    "difficulty": "Hard",
+    "tags": [
+      "brute force",
+      "dp",
+      "strings",
+      "two pointers"
+    ],
+    "acceptance_rate": null,
+    "likes": 7600,
+    "dislikes": null,
+    "metadata": {
+      "rating": 1600,
+      "contest_id": 814,
+      "index": "C",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "OpenStreetMap",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/1195/E",
+    "problem_description": null,
+    "difficulty": "Expert",
+    "tags": [
+      "data structures",
+      "two pointers"
+    ],
+    "acceptance_rate": null,
+    "likes": 3511,
+    "dislikes": null,
+    "metadata": {
+      "rating": 2100,
+      "contest_id": 1195,
+      "index": "E",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "DBMB and the Array",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/2193/A",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "brute force",
+      "math"
+    ],
+    "acceptance_rate": null,
+    "likes": 37403,
+    "dislikes": null,
+    "metadata": {
+      "rating": 800,
+      "contest_id": 2193,
+      "index": "A",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Meme Problem",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/1076/C",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "binary search",
+      "math"
+    ],
+    "acceptance_rate": null,
+    "likes": 13303,
+    "dislikes": null,
+    "metadata": {
+      "rating": 1300,
+      "contest_id": 1076,
+      "index": "C",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Potion Brewing Class",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/1654/D",
+    "problem_description": null,
+    "difficulty": "Expert",
+    "tags": [
+      "dfs and similar",
+      "math",
+      "number theory",
+      "trees"
+    ],
+    "acceptance_rate": null,
+    "likes": 3037,
+    "dislikes": null,
+    "metadata": {
+      "rating": 2100,
+      "contest_id": 1654,
+      "index": "D",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Isamatdin and His Magic Wand!",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/2167/C",
+    "problem_description": null,
+    "difficulty": "Easy",
+    "tags": [
+      "constructive algorithms",
+      "greedy",
+      "implementation",
+      "sortings"
+    ],
+    "acceptance_rate": null,
+    "likes": 34533,
+    "dislikes": null,
+    "metadata": {
+      "rating": 800,
+      "contest_id": 2167,
+      "index": "C",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Help Chef Gerasim",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/99/B",
+    "problem_description": null,
+    "difficulty": "Medium",
+    "tags": [
+      "implementation",
+      "sortings"
+    ],
+    "acceptance_rate": null,
+    "likes": 3174,
+    "dislikes": null,
+    "metadata": {
+      "rating": 1300,
+      "contest_id": 99,
+      "index": "B",
+      "type": "PROGRAMMING"
+    }
+  },
+  {
+    "title": "Event Dates",
+    "platform": "Codeforces",
+    "url": "https://codeforces.com/problemset/problem/45/D",
+    "problem_description": null,
+    "difficulty": "Hard",
+    "tags": [
+      "greedy",
+      "meet-in-the-middle",
+      "sortings"
+    ],
+    "acceptance_rate": null,
+    "likes": 1928,
+    "dislikes": null,
+    "metadata": {
+      "rating": 1900,
+      "contest_id": 45,
+      "index": "D",
+      "type": "PROGRAMMING"
+    }
+  }
+]
